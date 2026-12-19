@@ -87,3 +87,4 @@ h2{font-size:clamp(2rem,4.4vw,3.4rem);color:#fff}
 }
 @media(max-width:520px){.bar nav a.opt{display:none}.brand span{font-size:1.05rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+code{overflow-wrap:anywhere}
